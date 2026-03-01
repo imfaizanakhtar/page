@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Advanced Android Intent Test Page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { font-family: Arial; padding:20px; background:#f2f2f2; }
+h2 { color:#222; }
+a {
+  display:block;
+  margin:8px 0;
+  padding:12px;
+  background:#fff;
+  text-decoration:none;
+  border-radius:8px;
+  color:#000;
+  font-weight:bold;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+a:hover { background:#e6e6e6; }
+</style>
+</head>
+<body>
+
+<h2>Android Advanced Intent Testing</h2>
+
+<!-- Basic Actions -->
+<a href="tel:03001234567">📞 Dial Number</a>
+<a href="sms:03001234567">💬 Send SMS</a>
+<a href="mailto:test@example.com">📧 Send Email</a>
+<a href="geo:31.5204,74.3587">📍 Open Map Location</a>
+<a href="https://maps.google.com/?q=Lahore">🗺 Open Google Maps Search</a>
+
+<!-- App Links -->
+<a href="https://wa.me/923001234567">🟢 WhatsApp Chat</a>
+<a href="https://t.me/telegram">📨 Telegram Username</a>
+<a href="https://www.youtube.com/">▶ Open YouTube</a>
+<a href="https://www.facebook.com/">📘 Open Facebook</a>
+<a href="https://www.instagram.com/">📸 Open Instagram</a>
+
+<!-- Direct App Package Open -->
+<a href="intent://#Intent;package=com.whatsapp;end">Open WhatsApp App</a>
+<a href="intent://#Intent;package=com.instagram.android;end">Open Instagram App</a>
+<a href="intent://#Intent;package=com.facebook.katana;end">Open Facebook App</a>
+<a href="intent://#Intent;package=com.google.android.youtube;end">Open YouTube App Direct</a>
+<a href="intent://#Intent;package=org.telegram.messenger;end">Open Telegram App Direct</a>
+
+<!-- Play Store -->
+<a href="intent://details?id=com.snapchat.android#Intent;scheme=market;package=com.android.vending;end">
+Open Snapchat in Play Store
+</a>
+
+<!-- Settings (May depend on Android version) -->
+<a href="intent://#Intent;action=android.settings.SETTINGS;end">⚙ General Settings</a>
+<a href="intent://#Intent;action=android.settings.WIFI_SETTINGS;end">📶 WiFi Settings</a>
+<a href="intent://#Intent;action=android.settings.BLUETOOTH_SETTINGS;end">🔵 Bluetooth Settings</a>
+<a href="intent://#Intent;action=android.settings.LOCATION_SOURCE_SETTINGS;end">📍 Location Settings</a>
+<a href="intent://#Intent;action=android.settings.SECURITY_SETTINGS;end">🔐 Security Settings</a>
+<a href="intent://#Intent;action=android.settings.APPLICATION_SETTINGS;end">📦 Apps Settings</a>
+<a href="intent://#Intent;action=android.settings.DATA_ROAMING_SETTINGS;end">📡 Mobile Network Settings</a>
+<a href="intent://#Intent;action=android.settings.DATE_SETTINGS;end">📅 Date & Time Settings</a>
+<a href="intent://#Intent;action=android.settings.DISPLAY_SETTINGS;end">🖥 Display Settings</a>
+<a href="intent://#Intent;action=android.settings.SOUND_SETTINGS;end">🔊 Sound Settings</a>
+
+<!-- Google Services -->
+<a href="intent://#Intent;package=com.android.vending;end">🛒 Open Play Store</a>
+<a href="intent://#Intent;package=com.google.android.gms;end">🧩 Open Google Play Services</a>
+<a href="intent://#Intent;package=com.google.android.gm;end">📧 Open Gmail App</a>
+<a href="intent://#Intent;package=com.google.android.apps.maps;end">🗺 Open Maps App Direct</a>
+
+</body>
+</html>
